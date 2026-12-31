@@ -27,7 +27,7 @@ type BuildMetadataInput = {
   path?: string;
   title: string;
   description: string;
-  /** Skip the layout's `%s — Bella Mąka` title template (used for home). */
+  /** Skip the layout's `%s - Bella Mąka` title template (used for home). */
   absoluteTitle?: boolean;
   /** Share image; falls back to the hero poster with `imageAlt` as its alt. */
   image?: SocialImage;
@@ -54,7 +54,7 @@ export function buildMetadata({
   type = "website",
   publishedTime,
 }: BuildMetadataInput): Metadata {
-  const socialTitle = absoluteTitle ? title : `${title} — ${site.name}`;
+  const socialTitle = absoluteTitle ? title : `${title} - ${site.name}`;
   const socialImage: SocialImage = image ?? {
     ...defaultSocialImage,
     alt: imageAlt,

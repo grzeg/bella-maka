@@ -34,9 +34,9 @@ describe("buildMetadata", () => {
 
   it("keeps social title and description in sync with the page", () => {
     const meta = buildMetadata({ ...base, path: "/menu" });
-    expect(meta.openGraph?.title).toBe("Menu i ceny pizzy — Bella Mąka");
+    expect(meta.openGraph?.title).toBe("Menu i ceny pizzy - Bella Mąka");
     expect(meta.openGraph?.description).toBe("Opis menu.");
-    expect(meta.twitter?.title).toBe("Menu i ceny pizzy — Bella Mąka");
+    expect(meta.twitter?.title).toBe("Menu i ceny pizzy - Bella Mąka");
   });
 
   it("falls back to the hero poster when the page has no image", () => {

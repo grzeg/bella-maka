@@ -7,14 +7,14 @@ const dictionaries = {
     meta: {
       homeImageAlt: "Pizza z pieca w pizzerii Bella Mąka w Brzegu Dolnym",
       home: {
-        title: "Bella Mąka — Pizzeria w Brzegu Dolnym",
+        title: "Bella Mąka - Pizzeria w Brzegu Dolnym",
         description:
-          "Pizzeria Bella Mąka w Brzegu Dolnym — pizza z pieca, szybki dowóz i wynos. Zamówienia online przez pyszne.pl.",
+          "Pizzeria Bella Mąka w Brzegu Dolnym - pizza z pieca, szybki dowóz i wynos. Zamówienia online przez pyszne.pl.",
       },
       menu: {
         title: "Menu i ceny pizzy",
         description:
-          "Menu pizzerii Bella Mąka w Brzegu Dolnym — wybrane pizze i ceny. Pełna karta i zamówienia na pyszne.pl.",
+          "Menu pizzerii Bella Mąka w Brzegu Dolnym - wybrane pizze i ceny. Pełna karta i zamówienia na pyszne.pl.",
       },
       gallery: {
         title: "Galeria zdjęć",
@@ -33,7 +33,7 @@ const dictionaries = {
       blog: {
         title: "Nowości i promocje",
         description:
-          "Nowości i promocje pizzerii Bella Mąka w Brzegu Dolnym — blog.",
+          "Nowości i promocje pizzerii Bella Mąka w Brzegu Dolnym - blog.",
       },
       privacy: {
         title: "Polityka prywatności",
@@ -56,7 +56,7 @@ const dictionaries = {
       heroTitleLine1: "Pizza z pieca,",
       heroTitleLine2: "prosto z Brzegu Dolnego",
       heroSubtitle:
-        "Bella Mąka — rodzinna pizzeria przy ul. Stanisława Wyspiańskiego 16/Lok. 6A. Szybki dowóz i wynos, zamówienia online przez pyszne.pl.",
+        "Bella Mąka - rodzinna pizzeria przy ul. Stanisława Wyspiańskiego 16/Lok. 6A. Szybki dowóz i wynos, zamówienia online przez pyszne.pl.",
       ctaOrder: "Zamów online",
       ctaMenu: "Zobacz menu",
       featureDeliveryTitle: "Szybki dowóz",
@@ -71,19 +71,19 @@ const dictionaries = {
     },
     menu: {
       title: "Menu",
-      note: "Darmowa dostawa od 30 zł. Cena zawiera opakowanie. Pełna karta (pizza, sałatki, napoje, dodatki) i zamówienia online — na pyszne.pl.",
+      note: "Darmowa dostawa od 30 zł. Cena zawiera opakowanie. Pełna karta (pizza, sałatki, napoje, dodatki) i zamówienia online - na pyszne.pl.",
       pizzaImageAlt: "Pizza {name}",
       tagWege: "wege",
       tagOstre: "ostre",
       partialTitle: "To tylko część karty",
       partialSubtitle:
-        "Pełne menu — 20 rodzajów pizzy, sałatki, napoje i dodatki — oraz zamówienia online znajdziesz na pyszne.pl.",
+        "Pełne menu - 20 rodzajów pizzy, sałatki, napoje i dodatki - oraz zamówienia online znajdziesz na pyszne.pl.",
       partialCta: "Pełne menu i zamówienie",
     },
     gallery: {
       title: "Galeria",
-      subtitle: "Prosto z pieca i z sali — Bella Mąka na co dzień.",
-      imageAlt: "Bella Mąka — zdjęcie z pizzerii",
+      subtitle: "Prosto z pieca i z sali - Bella Mąka na co dzień.",
+      imageAlt: "Bella Mąka - zdjęcie z pizzerii",
       // Per-file alt (key = file name in public/images/gallery); files without an
       // entry fall back to the generic imageAlt above.
       photoAlts: {
@@ -195,7 +195,7 @@ const dictionaries = {
       alsoOn: "oraz na",
       facebook: "Facebooku",
       emptyState:
-        "Opinie klientów pojawią się tutaj wkrótce — zajrzyj do Google lub na Facebooka.",
+        "Opinie klientów pojawią się tutaj wkrótce - zajrzyj do Google lub na Facebooka.",
     },
     privacy: {
       title: "Polityka prywatności",
@@ -216,14 +216,14 @@ const dictionaries = {
       siteBy: "Projekt i wykonanie strony:",
     },
     cookieConsent: {
-      text: "Używamy plików cookie do analizy ruchu na stronie (Google Analytics). Możesz zaakceptować lub odrzucić — zobacz",
+      text: "Używamy plików cookie do analizy ruchu na stronie (Google Analytics). Możesz zaakceptować lub odrzucić - zobacz",
       privacyLink: "politykę prywatności",
       accept: "Akceptuj",
       decline: "Odrzuć",
     },
     blog: {
       title: "Blog",
-      empty: "Nie ma jeszcze żadnych wpisów — zajrzyj wkrótce.",
+      empty: "Nie ma jeszcze żadnych wpisów - zajrzyj wkrótce.",
       fromFacebook: "Z Facebooka",
       viewOnFacebook: "Zobacz oryginalny wpis na Facebooku",
       opensInNewTab: "(otwiera się w nowej karcie)",
@@ -241,14 +241,14 @@ const dictionaries = {
     meta: {
       homeImageAlt: "Oven-baked pizza at Bella Mąka pizzeria in Brzeg Dolny",
       home: {
-        title: "Bella Mąka — Pizzeria in Brzeg Dolny",
+        title: "Bella Mąka - Pizzeria in Brzeg Dolny",
         description:
-          "Bella Mąka pizzeria in Brzeg Dolny — oven-baked pizza, fast delivery and takeaway. Order online via pyszne.pl.",
+          "Bella Mąka pizzeria in Brzeg Dolny - oven-baked pizza, fast delivery and takeaway. Order online via pyszne.pl.",
       },
       menu: {
         title: "Pizza menu and prices",
         description:
-          "The Bella Mąka menu in Brzeg Dolny — selected pizzas and prices. Full menu and online orders on pyszne.pl.",
+          "The Bella Mąka menu in Brzeg Dolny - selected pizzas and prices. Full menu and online orders on pyszne.pl.",
       },
       gallery: {
         title: "Photo gallery",
@@ -268,7 +268,7 @@ const dictionaries = {
       blog: {
         title: "News and offers",
         description:
-          "News and offers from Bella Mąka pizzeria in Brzeg Dolny — the blog.",
+          "News and offers from Bella Mąka pizzeria in Brzeg Dolny - the blog.",
       },
       privacy: {
         title: "Privacy policy",
@@ -291,7 +291,7 @@ const dictionaries = {
       heroTitleLine1: "Pizza from the oven,",
       heroTitleLine2: "straight from Brzeg Dolny",
       heroSubtitle:
-        "Bella Mąka — a family pizzeria at ul. Stanisława Wyspiańskiego 16/Lok. 6A. Fast delivery and takeaway, order online via pyszne.pl.",
+        "Bella Mąka - a family pizzeria at ul. Stanisława Wyspiańskiego 16/Lok. 6A. Fast delivery and takeaway, order online via pyszne.pl.",
       ctaOrder: "Order online",
       ctaMenu: "See the menu",
       featureDeliveryTitle: "Fast delivery",
@@ -307,20 +307,20 @@ const dictionaries = {
     },
     menu: {
       title: "Menu",
-      note: "Free delivery from 30 zł. Price includes packaging. Full menu (pizza, salads, drinks, extras) and online orders — on pyszne.pl.",
+      note: "Free delivery from 30 zł. Price includes packaging. Full menu (pizza, salads, drinks, extras) and online orders - on pyszne.pl.",
       pizzaImageAlt: "{name} pizza",
       tagWege: "veggie",
       tagOstre: "spicy",
       partialTitle: "This is only part of the menu",
       partialSubtitle:
-        "Full menu — 20 kinds of pizza, salads, drinks and extras — plus online ordering, on pyszne.pl.",
+        "Full menu - 20 kinds of pizza, salads, drinks and extras - plus online ordering, on pyszne.pl.",
       partialCta: "Full menu & order",
     },
     gallery: {
       title: "Gallery",
       subtitle:
-        "Straight from the oven and the dining room — Bella Mąka, every day.",
-      imageAlt: "Bella Mąka — photo from the pizzeria",
+        "Straight from the oven and the dining room - Bella Mąka, every day.",
+      imageAlt: "Bella Mąka - photo from the pizzeria",
       // Per-file alt (key = file name in public/images/gallery); files without an
       // entry fall back to the generic imageAlt above.
       photoAlts: {
@@ -431,7 +431,7 @@ const dictionaries = {
       alsoOn: "and on",
       facebook: "Facebook",
       emptyState:
-        "Customer reviews will appear here soon — check Google or Facebook.",
+        "Customer reviews will appear here soon - check Google or Facebook.",
     },
     privacy: {
       title: "Privacy policy",
@@ -452,14 +452,14 @@ const dictionaries = {
       siteBy: "Website design & development:",
     },
     cookieConsent: {
-      text: "We use cookies to analyse site traffic (Google Analytics). You can accept or decline — see",
+      text: "We use cookies to analyse site traffic (Google Analytics). You can accept or decline - see",
       privacyLink: "privacy policy",
       accept: "Accept",
       decline: "Decline",
     },
     blog: {
       title: "Blog",
-      empty: "No posts yet — check back soon.",
+      empty: "No posts yet - check back soon.",
       fromFacebook: "From Facebook",
       viewOnFacebook: "See the original post on Facebook",
       opensInNewTab: "(opens in a new tab)",

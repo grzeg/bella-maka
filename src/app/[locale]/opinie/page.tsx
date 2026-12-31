@@ -76,7 +76,7 @@ export default async function OpiniePage({
               </p>
               <p className="text-card-foreground mt-2 text-sm">{review.text}</p>
               <p className="text-muted-foreground mt-3 text-sm font-medium">
-                — {review.author}
+                - {review.author}
               </p>
             </div>
           ))}

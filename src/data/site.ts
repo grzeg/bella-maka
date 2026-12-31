@@ -5,7 +5,7 @@ export const site = {
   cityLocative: "Brzegu Dolnym", // "w Brzegu Dolnym"
   url: "https://bellamaka.pl",
   description:
-    "Pizzeria Bella Mąka w Brzegu Dolnym — pizza z pieca, szybki dowóz i wynos. Zamówienia online przez pyszne.pl.",
+    "Pizzeria Bella Mąka w Brzegu Dolnym - pizza z pieca, szybki dowóz i wynos. Zamówienia online przez pyszne.pl.",
   phone: "+48 512 613 840",
   hours: [
     { day: "Poniedziałek – Sobota", hours: "14:00 – 22:00" },
