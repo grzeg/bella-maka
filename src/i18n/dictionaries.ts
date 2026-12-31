@@ -7,7 +7,7 @@ const dictionaries = {
     meta: {
       homeImageAlt: "Pizza z pieca w pizzerii Bella Mąka w Brzegu Dolnym",
       home: {
-        title: "Bella Mąka — Pizzeria w Brzegu Dolnym",
+        title: "Bella Mąka - Pizzeria w Brzegu Dolnym",
         description:
           "Pizzeria Bella Mąka w Brzegu Dolnym — pizza z pieca, szybki dowóz i wynos. Zamówienia online przez pyszne.pl.",
       },
@@ -241,7 +241,7 @@ const dictionaries = {
     meta: {
       homeImageAlt: "Oven-baked pizza at Bella Mąka pizzeria in Brzeg Dolny",
       home: {
-        title: "Bella Mąka — Pizzeria in Brzeg Dolny",
+        title: "Bella Mąka - Pizzeria in Brzeg Dolny",
         description:
           "Bella Mąka pizzeria in Brzeg Dolny — oven-baked pizza, fast delivery and takeaway. Order online via pyszne.pl.",
       },
