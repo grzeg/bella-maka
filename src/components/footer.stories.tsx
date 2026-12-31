@@ -25,4 +25,11 @@ export const Polish: Story = {
 
 export const English: Story = {
   args: { locale: "en" },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByText("Monday – Saturday")).toBeVisible();
+    await expect(canvas.getByText("Sunday")).toBeVisible();
+    await expect(
+      canvas.getByText(/Entrance at the back of the building/),
+    ).toBeVisible();
+  },
 };
