@@ -8,12 +8,11 @@ export const site = {
     "Pizzeria Bella Mąka w Brzegu Dolnym - pizza z pieca, szybki dowóz i wynos. Zamówienia online przez pyszne.pl.",
   phone: "+48 512 613 840",
   hours: [
-    { day: "Poniedziałek – Sobota", hours: "14:00 – 22:00" },
-    { day: "Niedziela", hours: "13:00 – 20:00" },
+    { days: "monSat", hours: "14:00 – 22:00" },
+    { days: "sunday", hours: "13:00 – 20:00" },
   ],
   address: {
     street: "ul. Stanisława Wyspiańskiego 16/Lok. 6A",
-    note: "Wejście od tyłu budynku",
     city: "Brzeg Dolny",
     postalCode: "56-120",
   },

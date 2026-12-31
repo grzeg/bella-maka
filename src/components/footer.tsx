@@ -14,7 +14,7 @@ export function Footer({ locale }: { locale: Locale }) {
           <p className="text-muted-foreground mt-2 text-sm">
             {site.address.street}
             <br />
-            {site.address.note}
+            {dict.location.addressNote}
             <br />
             {site.address.postalCode} {site.address.city}
           </p>
@@ -26,8 +26,8 @@ export function Footer({ locale }: { locale: Locale }) {
           </p>
           <ul className="text-muted-foreground mt-2 space-y-1 text-sm">
             {site.hours.map((h) => (
-              <li key={h.day} className="flex justify-between gap-4">
-                <span>{h.day}</span>
+              <li key={h.days} className="flex justify-between gap-4">
+                <span>{dict.location.days[h.days]}</span>
                 <span className="tabular-nums">{h.hours}</span>
               </li>
             ))}
