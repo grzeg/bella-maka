@@ -119,7 +119,7 @@ export default async function KontaktPage({
 
         <div className="border-border overflow-hidden rounded-xl border">
           <iframe
-            title={`${dict.contact.mapTitle} — ${site.name}`}
+            title={`${dict.contact.mapTitle} - ${site.name}`}
             className="h-full min-h-[320px] w-full"
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"

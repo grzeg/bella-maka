@@ -59,4 +59,4 @@ export const menuHighlights: MenuItem[] = [
 ];
 
 export const menuNote =
-  "Darmowa dostawa od 30 zł. Cena zawiera opakowanie. Pełna karta (pizza, sałatki, napoje, dodatki) i zamówienia online — na pyszne.pl.";
+  "Darmowa dostawa od 30 zł. Cena zawiera opakowanie. Pełna karta (pizza, sałatki, napoje, dodatki) i zamówienia online - na pyszne.pl.";
