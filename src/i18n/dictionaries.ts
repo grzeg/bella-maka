@@ -302,7 +302,7 @@ const dictionaries = {
       featureDeliveryDesc: "Straight to your door, free delivery from 30 zł.",
       featureLocationTitle: "Convenient location",
       featureLocationDesc:
-        "Entrance from the back of the building, 56-120 Brzeg Dolny.",
+        "Entrance at the back of the building, 56-120 Brzeg Dolny.",
       featureOvenTitle: "Fresh from the oven",
       featureOvenDesc: "Fresh dough, made on site every day.",
       highlightsTitle: "Our favourites",
