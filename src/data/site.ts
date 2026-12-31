@@ -9,7 +9,7 @@ export const site = {
   phone: "+48 512 613 840",
   hours: [
     { day: "Poniedziałek – Sobota", hours: "14:00 – 22:00" },
-    { day: "Niedziela", hours: "Zamknięte" },
+    { day: "Niedziela", hours: "13:00 – 20:00" },
   ],
   address: {
     street: "ul. Stanisława Wyspiańskiego 16/Lok. 6A",
