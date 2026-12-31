@@ -55,7 +55,7 @@ export default async function KontaktPage({
               <dd className="text-foreground mt-1">
                 {site.address.street}
                 <br />
-                {site.address.note}
+                {dict.location.addressNote}
                 <br />
                 {site.address.postalCode} {site.address.city}
               </dd>
@@ -81,10 +81,10 @@ export default async function KontaktPage({
                 <ul className="text-foreground space-y-1">
                   {site.hours.map((h) => (
                     <li
-                      key={h.day}
+                      key={h.days}
                       className="flex justify-between gap-4 sm:max-w-xs"
                     >
-                      <span>{h.day}</span>
+                      <span>{dict.location.days[h.days]}</span>
                       <span className="tabular-nums">{h.hours}</span>
                     </li>
                   ))}

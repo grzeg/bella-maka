@@ -207,6 +207,10 @@ const dictionaries = {
       p2: "Strona korzysta z plików cookie Google Analytics wyłącznie po wyrażeniu zgody w bannerze cookie. Zgodę można wycofać w dowolnym momencie, czyszcząc dane strony w przeglądarce.",
       p3Prefix: "Kontakt w sprawie danych osobowych:",
     },
+    location: {
+      addressNote: "Wejście od tyłu budynku",
+      days: { monSat: "Poniedziałek – Sobota", sunday: "Niedziela" },
+    },
     footer: {
       hoursTitle: "Godziny otwarcia",
       contactTitle: "Kontakt",
@@ -442,6 +446,10 @@ const dictionaries = {
         "The data controller is Bella Mąka, ul. Stanisława Wyspiańskiego 16/Lok. 6A, 56-120 Brzeg Dolny.",
       p2: "The site uses Google Analytics cookies only after consent is given in the cookie banner. Consent can be withdrawn at any time by clearing the site's data in your browser.",
       p3Prefix: "Contact regarding personal data:",
+    },
+    location: {
+      addressNote: "Entrance at the back of the building",
+      days: { monSat: "Monday – Saturday", sunday: "Sunday" },
     },
     footer: {
       hoursTitle: "Opening hours",
